@@ -14,16 +14,16 @@ export default function Hero() {
             solutions, AI-driven automation, and enterprise-grade software
             development for long-term digital success.
           </p>
+<div className="mt-8 flex gap-4 justify-start">
+  <button className="bg-accent text-white px-6 py-3 rounded-lg hover:scale-105 transition duration-300 shadow-md whitespace-nowrap">
+    Get Started
+  </button>
 
-          <div className="mt-8 flex flex-wrap gap-4">
-            <button className="bg-accent text-white px-6 py-3 rounded-lg hover:scale-105 transition duration-300 shadow-md">
-              Get Started
-            </button>
+  <button className="border border-primary text-primary px-6 py-3 rounded-lg hover:bg-primary hover:text-white transition duration-300 whitespace-nowrap">
+    Learn More
+  </button>
+</div>
 
-            <button className="border border-primary text-primary px-6 py-3 rounded-lg hover:bg-primary hover:text-white transition duration-300">
-              Learn More
-            </button>
-          </div>
 
           {/* Stats */}
           <div className="mt-12 grid grid-cols-3 gap-6 text-center">
